@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#09090d">
+<meta name="description" content="DEVIL ESPORTZ — Rise. Compete. Dominate. Competitive Free Fire teams, tournaments and esports community.">
+<title>DEVIL ESPORTZ | Rise. Compete. Dominate.</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#08080b;--panel:#111117;--panel2:#17171f;--red:#e51d36;--red2:#ff4058;--white:#f7f7fb;--muted:#a4a4b2;--line:rgba(255,255,255,.1);--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}.topline{height:4px;background:linear-gradient(90deg,#5c0816,var(--red),#ff7887)}
+header{position:sticky;top:0;z-index:50;background:rgba(8,8,11,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.7px}.brand-mark{width:43px;height:43px;display:grid;place-items:center;border:2px solid var(--red);transform:rotate(45deg);border-radius:10px;color:var(--red2);font-family:'Barlow Condensed',sans-serif;font-size:25px}.brand-mark span{transform:rotate(-45deg)}.brand b{display:block;font-size:16px}.brand small{display:block;color:var(--muted);font-size:8px;letter-spacing:2px}.navlinks{display:flex;align-items:center;gap:24px;font-size:11px;font-weight:800;letter-spacing:1px;color:#d6d6df}.navlinks a:hover,.socials a:hover{color:var(--red2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;background:var(--red);border:1px solid var(--red);color:white;font-size:11px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase;clip-path:polygon(0 0,100% 0,100% 78%,90% 100%,0 100%);transition:.2s;cursor:pointer}.nav-cta:hover,.btn:hover{background:var(--red2);transform:translateY(-2px)}.btn.ghost{background:transparent;border-color:rgba(255,255,255,.3)}.btn.ghost:hover{border-color:var(--red);background:rgba(229,29,54,.1)}.menu{display:none;background:transparent;color:white;border:1px solid var(--line);padding:9px 12px}
+.hero{min-height:680px;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 48%,rgba(229,29,54,.22),transparent 32%),linear-gradient(110deg,#08080b 22%,rgba(8,8,11,.84) 65%,rgba(8,8,11,.45)),repeating-linear-gradient(135deg,transparent 0 46px,rgba(255,255,255,.025) 47px 48px)}.hero:before{content:"";position:absolute;width:580px;height:580px;right:-140px;top:60px;border:1px solid rgba(229,29,54,.34);transform:rotate(45deg);box-shadow:0 0 0 35px rgba(229,29,54,.025),0 0 0 80px rgba(229,29,54,.018)}.hero:after{content:"DE";position:absolute;right:9%;bottom:-95px;font-family:'Barlow Condensed',sans-serif;font-size:clamp(250px,35vw,470px);font-weight:900;line-height:1;color:rgba(255,255,255,.025);pointer-events:none}.hero-inner{position:relative;z-index:2;padding:105px 0;max-width:780px}.eyebrow,.kicker{color:#ff7182;font-size:10px;font-weight:900;letter-spacing:3px;text-transform:uppercase}.hero h1{font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(66px,10vw,120px);line-height:.83;letter-spacing:-1px;margin:22px 0;text-transform:uppercase}.hero h1 span{display:block;color:var(--red2);text-shadow:0 8px 40px rgba(229,29,54,.24)}.hero p{max-width:590px;color:#c2c2cc;font-size:16px;margin:28px 0}.actions{display:flex;gap:13px;flex-wrap:wrap}.hero-meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:62px;color:#aaaab5;font-size:9px;font-weight:900;letter-spacing:1.5px}.hero-meta strong{color:white}.scroll-line{width:50px;height:1px;background:var(--red);display:inline-block;vertical-align:middle;margin-right:10px}
+section{padding:88px 0}.dark-section{background:#0d0d12;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}.section-head h2{font-family:'Barlow Condensed',Impact,sans-serif;font-size:clamp(38px,5vw,58px);line-height:.95;margin:9px 0 0;text-transform:uppercase}.section-head p{max-width:450px;color:var(--muted);margin:0;font-size:13px}.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.panel,.stat,.team,.event,.feature,.empty{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);position:relative;overflow:hidden}.panel{padding:32px}.panel h3{font-family:'Barlow Condensed',sans-serif;font-size:31px;margin:0 0 10px}.panel p{color:var(--muted);font-size:14px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{padding:22px}.stat strong{display:block;color:var(--red2);font-family:'Barlow Condensed',sans-serif;font-size:31px}.stat span{color:var(--muted);font-size:9px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.team{min-height:255px;padding:25px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}.team:hover,.event:hover,.feature:hover{transform:translateY(-4px);border-color:rgba(255,64,88,.55)}.team-symbol{width:58px;height:58px;display:grid;place-items:center;border:1px solid rgba(229,29,54,.6);background:rgba(229,29,54,.09);color:var(--red2);font-family:'Barlow Condensed',sans-serif;font-size:23px;font-weight:900}.team h3,.event h3,.feature h3{font-family:'Barlow Condensed',sans-serif;font-size:26px;margin:16px 0 4px;text-transform:uppercase}.team p,.event p,.feature p{color:var(--muted);font-size:12px;margin:0}.tag{color:#ff7c8b;font-size:9px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;margin-top:17px}
+.event{transition:.2s}.event-banner{height:130px;padding:22px;display:flex;align-items:end;background:radial-gradient(circle at 78% 28%,rgba(255,54,79,.45),transparent 32%),linear-gradient(125deg,#300b14,#121218 70%);font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;color:#ff9aa6;letter-spacing:1px}.event-body{padding:24px}.event-body h3{margin-top:0}.event-body .btn{margin-top:20px}.event-body .btn.disabled{opacity:.55;cursor:default;pointer-events:none}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{padding:27px;transition:.2s}.feature-number{font-size:10px;color:var(--red2);font-weight:900;letter-spacing:2px}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--panel)}table{width:100%;border-collapse:collapse;min-width:540px}th,td{text-align:left;padding:16px 19px;border-bottom:1px solid var(--line);font-size:12px}th{background:#191920;color:#ff8a98;text-transform:uppercase;letter-spacing:1px;font-size:9px}td{color:#d5d5de}.empty{text-align:center;padding:28px;color:var(--muted);font-size:13px}
+.community{padding:58px 28px;text-align:center;border:1px solid rgba(229,29,54,.35);background:radial-gradient(ellipse at 85% 45%,rgba(229,29,54,.23),transparent 42%),linear-gradient(120deg,#1b090e,#111117)}.community h2{font-family:'Barlow Condensed',sans-serif;font-size:clamp(40px,6vw,66px);line-height:.95;margin:12px auto;max-width:760px;text-transform:uppercase}.community p{max-width:600px;color:#c2bbc0;margin:17px auto 25px;font-size:13px}.community .actions{justify-content:center}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--muted);font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.socials{display:flex;gap:18px}.socials a:hover{color:var(--red2)}.notice{position:fixed;right:18px;bottom:18px;z-index:80;background:#202027;border:1px solid var(--line);padding:13px 17px;color:white;font-size:12px;display:none}.notice.show{display:block}
+@media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#101015;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.about-grid{grid-template-columns:1fr}.section-head{display:block}.section-head p{margin-top:15px}.hero{min-height:610px}}
+@media(max-width:600px){.wrap{width:calc(100% - 30px)}section{padding:65px 0}.cards,.features{grid-template-columns:1fr}.hero-inner{padding:82px 0}.hero h1{font-size:clamp(62px,17vw,90px)}.hero p{font-size:14px}.hero-meta{gap:14px;margin-top:42px}.panel{padding:24px}.community{padding:42px 18px}.brand b{font-size:14px}.brand small{font-size:7px}}
+
+.roster-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.roster-card{background:linear-gradient(145deg,#191920,#101015);border:1px solid var(--line);padding:25px;position:relative;overflow:hidden;transition:.2s}
+.roster-card:hover{border-color:rgba(255,64,88,.55);transform:translateY(-3px)}
+.roster-card:after{content:"";position:absolute;width:190px;height:190px;right:-100px;top:-100px;border:1px solid rgba(229,29,54,.18);transform:rotate(45deg);pointer-events:none}
+.roster-top{display:flex;align-items:center;gap:16px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.roster-top h3{font-family:'Barlow Condensed',sans-serif;font-size:31px;line-height:1;margin:7px 0 0}
+.leaders{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}
+.leaders>div,.player{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);padding:12px}
+.leaders small,.player small{display:block;color:#ff7c8b;font-size:8px;font-weight:900;letter-spacing:1.4px;margin-bottom:4px}
+.leaders strong,.player strong{font-size:12px;letter-spacing:.4px}
+.roster-label{font-size:9px;color:var(--muted);font-weight:900;letter-spacing:1.7px;margin:20px 0 10px}
+.player-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+@media(max-width:700px){.roster-grid{grid-template-columns:1fr}.roster-card{padding:20px}}
+\n</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home" aria-label="DEVIL ESPORTZ home"><div class="brand-mark"><span>DE</span></div><div><b>DEVIL ESPORTZ</b><small>OFFICIAL ESPORTS ORGANISATION</small></div></a>
+<nav class="navlinks" id="navlinks"><a href="#about">ABOUT</a><a href="#teams">TEAMS</a><a href="#tournaments">TOURNAMENTS</a><a href="#standings">STANDINGS</a><a href="#community">COMMUNITY</a></nav>
+<a class="nav-cta" href="#tournaments">Explore Events</a><button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰ MENU</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-inner">
+<div class="eyebrow">Competitive spirit • Teamwork • Excellence</div>
+<h1>RISE.<span>COMPETE.</span>DOMINATE.</h1>
+<p>Welcome to DEVIL ESPORTZ — built for competitive players, ambitious teams and unforgettable esports moments. We don't just play the game. We build the legacy.</p>
+<div class="actions"><a class="btn" href="#teams">Explore Our Teams</a><a class="btn ghost" href="#tournaments">Tournament Central</a></div>
+<div class="hero-meta"><span><strong>01</strong> &nbsp; TEAM DEVELOPMENT</span><span><strong>02</strong> &nbsp; COMPETITIVE GAMING</span><span><strong>03</strong> &nbsp; TOURNAMENTS</span></div>
+</div></section>
+<section id="about"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Who we are</div><h2>MORE THAN A TEAM.<br>WE ARE A MOVEMENT.</h2></div><p>Building a stronger competitive community through discipline, strategy, teamwork and opportunity.</p></div>
+<div class="about-grid"><div class="panel"><h3>OUR MISSION</h3><p>DEVIL ESPORTZ is an esports organisation focused on developing competitive talent, building strong teams and creating exciting tournament experiences. We give players a platform to improve, compete and make their mark.</p><p>Every match is a chance to learn. Every tournament is an opportunity to grow. Every teammate matters.</p></div>
+<div class="stats"><div class="stat"><strong>TEAM</strong><span>First mindset</span></div><div class="stat"><strong>SKILL</strong><span>Always improving</span></div><div class="stat"><strong>GRIT</strong><span>Never stop learning</span></div><div class="stat"><strong>UNITY</strong><span>One community</span></div></div></div>
+</div></section>
+<section class="dark-section" id="teams"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Our competitive family</div><h2>BUILT BY TEAMS.</h2></div><p>Meet the squads representing DEVIL ESPORTZ. Team leadership and player names are displayed as provided by the organisation.</p></div>
+<div class="roster-grid">
+<article class="roster-card"><div class="roster-top"><div class="team-symbol">DE</div><div><span class="tag">MAIN ORGANISATION</span><h3>DEVIL ESPORTZ</h3></div></div>
+<div class="leaders"><div><small>CAPTAIN</small><strong>DE DEVIL</strong></div><div><small>IGL</small><strong>DE CANDY</strong></div></div>
+<div class="roster-label">PLAYER ROSTER</div><div class="player-grid"><div class="player"><small>PLAYER 01</small><strong>DE MAXX</strong></div><div class="player"><small>PLAYER 02</small><strong>DE PIDUGU</strong></div><div class="player"><small>PLAYER 03</small><strong>DE HARI</strong></div><div class="player"><small>PLAYER 04</small><strong>DE MAHI</strong></div></div></article>
+<article class="roster-card"><div class="roster-top"><div class="team-symbol">DD</div><div><span class="tag">COMPETITIVE SQUAD</span><h3>DEVIL DOMINON</h3></div></div>
+<div class="leaders"><div><small>CAPTAIN</small><strong>DE VISHU</strong></div><div><small>IGL</small><strong>DE FLUPY</strong></div></div>
+<div class="roster-label">PLAYER ROSTER</div><div class="player-grid"><div class="player"><small>PLAYER 01</small><strong>DE DABBA</strong></div><div class="player"><small>PLAYER 02</small><strong>DE HARSHITH</strong></div><div class="player"><small>PLAYER 03</small><strong>DE SPIDY</strong></div><div class="player"><small>PLAYER 04</small><strong>DE DHANU</strong></div></div></article>
+</div></div></section>
+<section id="tournaments"><div class="wrap">
+<div class="section-head"><div><div class="kicker">The battleground</div><h2>TOURNAMENT CENTRAL.</h2></div><p>Event announcements, registration information, match schedules and results — all in one place.</p></div>
+<div class="cards">
+<article class="event"><div class="event-banner">COMPETE • IMPROVE • WIN</div><div class="event-body"><h3>UPCOMING EVENTS</h3><p>Official tournament announcements and slot information will be posted here. Follow our socials for the latest updates.</p><a class="btn" href="#community">Get Updates</a></div></article>
+<article class="event"><div class="event-banner">YOUR ROAD TO THE TOP</div><div class="event-body"><h3>TEAM REGISTRATION</h3><p>Registration opens with each event announcement. Check the official rules and eligibility before applying.</p><a class="btn ghost" href="#community">Registration Updates</a></div></article>
+<article class="event"><div class="event-banner">EVERY POINT COUNTS</div><div class="event-body"><h3>RESULTS & STANDINGS</h3><p>Verified match results and tournament rankings will be published in the standings section.</p><a class="btn ghost" href="#standings">View Standings</a></div></article>
+</div></div></section>
+<section class="dark-section" id="standings"><div class="wrap">
+<div class="section-head"><div><div class="kicker">The leaderboard</div><h2>PROVE YOUR PLACE.</h2></div><p>Official points tables and verified rankings will be updated after tournament matches.</p></div>
+<div class="table-wrap"><table><thead><tr><th>Rank</th><th>Team</th><th>Matches</th><th>Placement Pts</th><th>Eliminations</th><th>Total</th></tr></thead><tbody><tr><td colspan="6" style="text-align:center;color:#aaa">No verified standings published yet. Check tournament announcements for updates.</td></tr></tbody></table></div>
+</div></section>
+<section><div class="wrap">
+<div class="section-head"><div><div class="kicker">What drives us</div><h2>THE DEVIL STANDARD.</h2></div><p>Our values shape the way we play, manage and grow together.</p></div>
+<div class="features"><article class="feature"><div class="feature-number">01 / DISCIPLINE</div><h3>TRAIN WITH PURPOSE.</h3><p>Consistency, preparation and a willingness to improve every day.</p></article><article class="feature"><div class="feature-number">02 / STRATEGY</div><h3>THINK AS ONE.</h3><p>Smart decisions, clear communication and trust in the team.</p></article><article class="feature"><div class="feature-number">03 / RESPECT</div><h3>GROW TOGETHER.</h3><p>Respect teammates, opponents, organisers and the wider community.</p></article></div>
+</div></section>
+<section id="community"><div class="wrap"><div class="community"><div class="kicker">Join the community</div><h2>YOUR NEXT CHAPTER STARTS HERE.</h2><p>Follow DEVIL ESPORTZ for gameplay, live streams, tournament announcements and community updates.</p><div class="actions"><a class="btn" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a><a class="btn ghost" href="https://www.instagram.com/devil_esportz/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><div><strong style="color:#fff">DEVIL ESPORTZ</strong><br>RISE. COMPETE. DOMINATE.</div><div class="socials"><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://www.instagram.com/devil_esportz/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="#home">Back to top ↑</a></div><div>© <span id="year"></span> DEVIL ESPORTZ. All rights reserved.</div></div></footer>
+<div class="notice" id="notice" role="status">Welcome to DEVIL ESPORTZ!</div>
+<script>
+const menuBtn=document.getElementById('menuBtn');
+const nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',event=>{const target=document.querySelector(link.getAttribute('href'));if(target){event.preventDefault();target.scrollIntoView({behavior:'smooth'});}}));
+</script>
+</body></html>
